@@ -2,6 +2,14 @@
 
 All notable changes to `filament-plugin-tools` will be documented in this file
 
+## 3.1.1 - 2026-12-09
+
+### What's Changed
+
+* Bump stefanzweifel/changelog-updater-action from 1.13.0 to 1.13.3 by @dependabot[bot] in https://github.com/lara-zeus/filament-plugin-tools/pull/25
+
+**Full Changelog**: https://github.com/lara-zeus/filament-plugin-tools/compare/3.1.0...3.1.1
+
 ## 2.0.5 - 2026-04-16
 
 ### What's Changed
