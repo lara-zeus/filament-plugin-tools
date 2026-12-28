@@ -60,6 +60,7 @@ class MyPlugin extends FilamentPluginTools implements Plugin
 - **`HasResources`**: `resources(array $resources)`, `getResources()`, `resolveResource(string $resource)`, `static getResource(string $resource)` — merges `config($id . '.resources')` with panel overrides.
 - **`HasModels` / `HasEnums`**: `models(array)` / `enums(array)` and `static getModel(string)` / `static getEnum(string)` — merge `config($id . '.models')` or `config($id . '.enums')` with panel overrides.
 - **`HasNavigationGroupLabel`**: `navigationGroupLabel(string|UnitEnum|Closure|null $label)`, `getNavigationGroupLabel()`.
+- **`HasNavigationSort`**: `navigationSort(array|int|Closure|null $sort)`, `getNavigationSort(?string $resource = null, ?int $default = null): ?int`.
 - **`HasNavigationBadges` / `CanDisableBadges`**: `showNavigationBadges(Closure|bool $show = true, ?string $resource = null)`, `hideNavigationBadges(...)`, `getShowNavigationBadges(?string $resource = null)`, `static getNavigationBadgesVisibility(?string $resource = null)`.
 - **`CanHideResources`**: `hideResources(array $resources)`, `getHiddenResources()`, `static isResourceVisible(string $resource)`.
 - **`CanDisableResources`**: `disableResources(array $resources)`, `isResourceDisabled(string $resource)`.

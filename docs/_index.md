@@ -1,6 +1,6 @@
 ---
-title: v2
+title: v3
 slogan: Set of tools to configure your plugin easily
 githubUrl: https://github.com/lara-zeus/filament-plugin-tools
-branch: 2.x
+branch: 3.x
 ---

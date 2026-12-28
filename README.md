@@ -64,7 +64,7 @@
 ## Features
 
 ### Plugin Configuration Traits
-- **Navigation & Badges** — Configure navigation group labels, navigation badges, and global search visibility (`HasNavigationGroupLabel`, `HasNavigationBadges`, `CanDisableBadges`, `CanGloballySearch`).
+- **Navigation & Badges** — Configure navigation group labels, navigation sort order, navigation badges, and global search visibility (`HasNavigationGroupLabel`, `HasNavigationSort`, `HasNavigationBadges`, `CanDisableBadges`, `CanGloballySearch`).
 - **Resources & Actions** — Hide or disable plugin resources, override resource classes, and toggle sticky actions (`HasResources`, `CanHideResources`, `CanDisableResources`, `CanStickyActions`).
 - **Models, Enums & Uploads** — Let users swap models, enums, route name prefixes, and upload disks/directories (`HasModels`, `HasEnums`, `HasRouteNamePrefix`, `HasUploads`).
 
