@@ -2,6 +2,17 @@
 
 All notable changes to `filament-plugin-tools` will be documented in this file
 
+## 3.1.2 - 2026-12-28
+
+### What's Changed
+
+* chore: switch dependabot-auto-merge to pull_request trigger by @atmonshi in https://github.com/lara-zeus/filament-plugin-tools/pull/29
+* Bump stefanzweifel/git-auto-commit-action from 7.2.1 to 7.3.1 by @dependabot\[bot\] in https://github.com/lara-zeus/filament-plugin-tools/pull/28
+* Bump stefanzweifel/changelog-updater-action from 1.13.3 to 1.13.4 by @dependabot\[bot\] in https://github.com/lara-zeus/filament-plugin-tools/pull/27
+* feat: add HasNavigationSort concern by @atmonshi in https://github.com/lara-zeus/filament-plugin-tools/pull/30
+
+**Full Changelog**: https://github.com/lara-zeus/filament-plugin-tools/compare/3.1.1...3.1.2
+
 ## 2.0.3 - 2025-10-21
 
 ### What's Changed
